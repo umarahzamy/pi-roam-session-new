@@ -1,0 +1,25 @@
+{
+	"name": "pi-roam-session-new",
+	"version": "0.1.1",
+	"description": "A Pi Roam command that opens a session's own New… add sheet from the tab bar's + menu.",
+	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/umarahzamy/pi-roam-session-new.git"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.5",
+		"@types/node": "22.19.19",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"check": "tsc -p . && biome check --error-on-warnings . && pi-roam plugin check ."
+	}
+}

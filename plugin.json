@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "umarahzamy.sessionnew",
+	"version": "0.1.1",
+	"title": "Session add view",
+	"description": "Opens a session area's add-view + menu (views, unopened things, New…) for the focused pane group, with Alt+J/K moving through the list and Enter opening the focused item.",
+	"requires": ["pi.coding", "pi.transcript"]
+}
